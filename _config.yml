@@ -14,13 +14,13 @@ plugins:
 # Collections
 collections:
   apps:
-    output: true
+    output: false
     permalink: /apps/:name
   math:
     output: true
     permalink: /math/:name
   progress:
-    output: true
+    output: false
     permalink: /progress/:name
 
 # Defaults
@@ -44,4 +44,13 @@ defaults:
       path: ""
     values:
       layout: "default"
+
+# Archived sections (kept in repo, not published)
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
+  - apps.html
+  - progress.html
 
